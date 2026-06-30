@@ -1,12 +1,12 @@
 # Hi there, I'm Mike Jerald Marzan 👋
 
 ## 🚀 About Me
-I am a Computer Science graduate (Class of 2026, Academic Excellence & Senior Programmer Awardee)[cite: 1] with hands-on experience designing, building, and deploying real-world tech solutions[cite: 1]. I specialize in bridging the gap between hardware and software, integrating microcontrollers with full-stack web and mobile applications[cite: 1].
+I am a Computer Science graduate (Class of 2026, Academic Excellence & Senior Programmer Awardee) with hands-on experience designing, building, and deploying real-world tech solutions. I specialize in bridging the gap between hardware and software, integrating microcontrollers with full-stack web and mobile applications.
 
-- 🔭 I'm currently working as a Freelance Full Stack Developer at Synergy Projects, creating end-to-end solutions spanning web, mobile (React Native), and embedded systems[cite: 1].
-- 🏢 Previously developed and deployed the ETEEAP admission platform for Central Luzon State University (CLSU)[cite: 1].
-- 🌱 I'm deeply interested in AI-driven Computer Vision (YOLO) and IoT automation[cite: 1].
-- 📫 How to reach me: Jerald02marzan@gmail.com[cite: 1]
+- 🔭 I'm currently working as a Freelance Full Stack Developer at Synergy Projects, creating end-to-end solutions spanning web, mobile (React Native), and embedded systems.
+- 🏢 Previously developed and deployed the ETEEAP admission platform for Central Luzon State University (CLSU).
+- 🌱 I'm deeply interested in AI-driven Computer Vision (YOLO) and IoT automation.
+- 📫 How to reach me: Jerald02marzan@gmail.com
 
 ## 🛠 My Tech Stack
 
